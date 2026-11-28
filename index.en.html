@@ -238,6 +238,7 @@
             <li>Datenverarbeitung: Browser (Lokal) vs. Server</li>
             <li>Bereitstellung der Website und Server-Protokolldaten</li>
             <li>Kontaktaufnahme per E-Mail</li>
+            <li>Hilfe-Assistent (Chat)</li>
             <li>Drittanbieter-Integrationen (Cloud-Speicher)</li>
             <li>Cookies und lokale Speicherung</li>
             <li>Externe Dienstleister und Serverstandort</li>
@@ -300,21 +301,36 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">6. Drittanbieter-Integrationen (Google Drive, Dropbox)</h2>
+          <h2 class="section-title">6. Hilfe-Assistent (Chat)</h2>
+          <p>Auf den Seiten von kodinitools.com können Sie dem Hilfe-Assistenten „Kodini“ Fragen zur Bedienung der Tools stellen. Der Assistent gibt nur Auskunft; er hat keinen Zugriff auf Ihre Dateien und führt keine Aktionen in den Tools aus. Bitte geben Sie im Chat keine persönlichen Daten ein.</p>
+
+          <ul>
+            <li><strong>Verarbeitung Ihrer Frage:</strong> Ihre Frage, die letzten Fragen und Antworten desselben Gesprächs und die Angabe, auf welcher Tool-Seite Sie sich befinden, werden an unseren Server übertragen. Dort wird in unseren Hilfetexten nach einer passenden Antwort gesucht.</li>
+            <li><strong>Formulierung der Antwort durch Anthropic:</strong> Findet sich ein passender Hilfetext, senden wir Ihre Frage, den Gesprächsverlauf und die gefundenen Hilfetexte an den KI-Dienst Claude der Anthropic, PBC (USA), der daraus die Antwort formuliert. Ihre IP-Adresse wird dabei nicht übermittelt. Findet sich kein passender Hilfetext, erhalten Sie eine feste Antwort; in diesem Fall wird nichts an Anthropic übertragen.</li>
+            <li><strong>Fragen ohne Antwort:</strong> Findet der Hilfe-Assistent zu einer Frage keine Antwort, speichern wir den Fragetext zusammen mit Zeitpunkt, Sprache und der Seite, auf der die Frage gestellt wurde, um unsere Hilfetexte zu verbessern. Eine IP-Adresse oder andere Angaben zu Ihrer Person werden dabei nicht gespeichert. E-Mail-Adressen und längere Nummern werden vor dem Speichern unkenntlich gemacht. Die Einträge werden nach 30 Tagen automatisch gelöscht.</li>
+            <li><strong>Missbrauchsschutz:</strong> Um die Zahl der Fragen pro Besucher zu begrenzen, wird Ihre IP-Adresse nur als unumkehrbarer Prüfwert (Hash) im Arbeitsspeicher geführt, der täglich wechselt und nicht gespeichert wird.</li>
+            <li><strong>Im Browser:</strong> Der Gesprächsverlauf wird nur im Sitzungsspeicher (SessionStorage) Ihres Browser-Tabs abgelegt und beim Schließen des Tabs gelöscht. Der Assistent setzt keine Cookies. Mit „Neuer Chat“ können Sie den Verlauf jederzeit löschen.</li>
+            <li><strong>Antworten</strong> werden auf unserem Server nicht gespeichert. Wir zählen lediglich anonym, wie viele Fragen gestellt wurden.</li>
+            <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer schnellen Hilfe zu unseren Tools und an der Verbesserung unserer Hilfetexte).</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">7. Drittanbieter-Integrationen (Google Drive, Dropbox)</h2>
           <p>Sofern Sie Dateien nicht direkt von Ihrem Endgerät hochladen, sondern über Schnittstellen von Drittanbietern (wie Google Drive oder Dropbox) bereitstellen, verarbeiten wir diese ausschließlich zur Erbringung der von Ihnen explizit gestarteten Funktion.</p>
 
           <p style="margin-top:.8rem">Es erfolgt keine permanente Verknüpfung mit Drittanbieter-Konten. Auch für diese Dateien gilt die strikte automatische Löschfrist von maximal 12 Stunden.</p>
         </section>
 
         <section class="section">
-          <h2 class="section-title">7. Cookies und lokale Speicherung</h2>
+          <h2 class="section-title">8. Cookies und lokale Speicherung</h2>
           <p>Unsere Website verwendet ausschließlich technisch notwendige Cookies bzw. lokale Speicherfunktionen Ihres Browsers (LocalStorage), um nutzerseitige Einstellungen (wie Theme-Auswahl oder Spracheinstellungen) für Ihren nächsten Besuch zu sichern.</p>
 
           <p style="margin-top:.8rem">Wir setzen keine Analyse-, Marketing- oder Tracking-Cookies ein und verwenden weder Google Analytics noch den Google Tag Manager. Ein Cookie-Banner ist daher nicht erforderlich. Sie können das Setzen von Cookies in den Einstellungen Ihres Webbrowsers jederzeit deaktivieren oder bestehende Cookies löschen.</p>
         </section>
 
         <section class="section">
-          <h2 class="section-title">8. Externe Dienstleister und Serverstandort</h2>
+          <h2 class="section-title">9. Externe Dienstleister und Serverstandort</h2>
           <p>Zur Bereitstellung unseres Online-Angebots greifen wir auf folgende Dienstleister zurück:</p>
 
           <ul>
@@ -322,13 +338,16 @@
             Anbieter: Hostinger International Ltd.<br>
             Serverstandort: Deutschland (Europäische Union).<br>
             Die Übertragung von Daten an den Server erfolgt ausschließlich nach den Datenschutzstandards der DSGVO. Mit dem Anbieter besteht eine Vereinbarung zur Auftragsverarbeitung (AVV). Weitere Informationen: <a href="https://www.hostinger.de/datenschutzrichtlinie" target="_blank" rel="noopener">Hostinger Datenschutzerklärung</a></li>
+            <li><strong>KI-Dienst für den Hilfe-Assistenten:</strong><br>
+            Anbieter: Anthropic, PBC, San Francisco, USA (Dienst „Claude“).<br>
+            Übermittelt werden nur Fragen an den Hilfe-Assistenten, der Gesprächsverlauf und die passenden Hilfetexte (siehe Abschnitt 6), ohne IP-Adresse. Die Übermittlung in die USA erfolgt auf Grundlage der EU-Standardvertragsklauseln. Weitere Informationen: <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic Datenschutzerklärung</a></li>
             <li><strong>Google Search Console:</strong><br>
             Wir nutzen die Google Search Console zur technischen Diagnose und Auffindbarkeit unserer Website in der Google-Suche. Hierbei werden lediglich aggregierte, nicht personenbezogene Kennzahlen erfasst. Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung</a></li>
           </ul>
         </section>
 
         <section class="section">
-          <h2 class="section-title">9. Rechtsgrundlagen der Verarbeitung</h2>
+          <h2 class="section-title">10. Rechtsgrundlagen der Verarbeitung</h2>
           <p>Soweit die DSGVO anwendbar ist, stützt sich die Datenverarbeitung auf folgende Rechtsgrundlagen (Art. 6 Abs. 1 DSGVO):</p>
 
           <ul>
@@ -341,16 +360,17 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">10. Dauer der Speicherung und Löschung</h2>
+          <h2 class="section-title">11. Dauer der Speicherung und Löschung</h2>
           <ul>
             <li><strong>Dateiinhalte (Server-Tools):</strong> Werden flüchtig im Speicher gehalten bzw. nach spätestens 12 Stunden automatisiert, vollständig und unwiderruflich von den Servern gelöscht.</li>
             <li><strong>Client-seitige Tools:</strong> Daten verbleiben ausschließlich auf Ihrem Gerät und werden von uns zu keinem Zeitpunkt gespeichert.</li>
+            <li><strong>Hilfe-Assistent:</strong> Antworten werden nicht gespeichert. Fragen, zu denen der Assistent keine Antwort findet, werden nach 30 Tagen automatisch gelöscht. Der Gesprächsverlauf im Browser wird beim Schließen des Tabs gelöscht.</li>
             <li><strong>Server-Verbindungsdaten:</strong> Werden rollierend gelöscht, sobald der technische Zweck der Sicherheitsprotokollierung erfüllt ist.</li>
           </ul>
         </section>
 
         <section class="section">
-          <h2 class="section-title">11. Ihre Rechte</h2>
+          <h2 class="section-title">12. Ihre Rechte</h2>
           <p>Nach Maßgabe des Schweizer DSG sowie der DSGVO (bei Anwendbarkeit) stehen Ihnen folgende Rechte bezüglich Ihrer Daten zu:</p>
 
           <ul>
@@ -369,7 +389,7 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">12. Aktualisierungen dieser Richtlinie</h2>
+          <h2 class="section-title">13. Aktualisierungen dieser Richtlinie</h2>
           <p>Wir behalten uns das Recht vor, diese Datenschutzrichtlinie anzupassen, sofern dies aufgrund rechtlicher Neuerungen oder technischer Weiterentwicklungen erforderlich wird. Die jeweils aktuelle Fassung ist jederzeit unter <a href="https://kodinitools.com/datenschutz/">kodinitools.com</a> abrufbar.</p>
         </section>
 
@@ -390,6 +410,7 @@
             <li>Data Processing: Browser (Local) vs. Server</li>
             <li>Provision of the Website and Server Log Data</li>
             <li>Contact by Email</li>
+            <li>Help Assistant (Chat)</li>
             <li>Third-Party Integrations (Cloud Storage)</li>
             <li>Cookies and Local Storage</li>
             <li>External Service Providers and Server Location</li>
@@ -452,21 +473,36 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">6. Third-Party Integrations (Google Drive, Dropbox)</h2>
+          <h2 class="section-title">6. Help Assistant (Chat)</h2>
+          <p>On the pages of kodinitools.com you can ask the help assistant “Kodini” questions about using the tools. The assistant only provides information; it has no access to your files and performs no actions in the tools. Please do not enter any personal data in the chat.</p>
+
+          <ul>
+            <li><strong>Processing of your question:</strong> Your question, the previous questions and answers of the same conversation and the tool page you are on are transmitted to our server, where our help texts are searched for a suitable answer.</li>
+            <li><strong>Answer phrased by Anthropic:</strong> If a suitable help text is found, we send your question, the conversation history and the help texts found to the AI service Claude by Anthropic, PBC (USA), which phrases the answer. Your IP address is not transmitted. If no suitable help text is found, you receive a fixed answer; in this case nothing is sent to Anthropic.</li>
+            <li><strong>Questions without an answer:</strong> If the help assistant cannot find an answer to a question, we store the question text together with the time, language and the page on which the question was asked in order to improve our help texts. No IP address or other personal details are stored. Email addresses and longer numbers are made unrecognizable before storage. The entries are deleted automatically after 30 days.</li>
+            <li><strong>Abuse protection:</strong> To limit the number of questions per visitor, your IP address is only kept as an irreversible check value (hash) in memory, which changes daily and is not stored.</li>
+            <li><strong>In your browser:</strong> The conversation history is kept only in the session storage (SessionStorage) of your browser tab and is deleted when you close the tab. The assistant sets no cookies. You can delete the history at any time with “New chat”.</li>
+            <li><strong>Answers</strong> are not stored on our server. We only count anonymously how many questions were asked.</li>
+            <li><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (legitimate interest in providing quick help with our tools and in improving our help texts).</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">7. Third-Party Integrations (Google Drive, Dropbox)</h2>
           <p>If you do not upload files directly from your device but provide them via third-party interfaces (such as Google Drive or Dropbox), we process them exclusively to perform the function you explicitly initiated.</p>
 
           <p style="margin-top:.8rem">No permanent link to third-party accounts is established. The strict automatic deletion period of a maximum of 12 hours also applies to these files.</p>
         </section>
 
         <section class="section">
-          <h2 class="section-title">7. Cookies and Local Storage</h2>
+          <h2 class="section-title">8. Cookies and Local Storage</h2>
           <p>Our website uses only technically necessary cookies or your browser's local storage functions (LocalStorage) to save user-side settings (such as theme selection or language preferences) for your next visit.</p>
 
           <p style="margin-top:.8rem">We do not use any analytics, marketing or tracking cookies, and we use neither Google Analytics nor Google Tag Manager. A cookie banner is therefore not required. You can disable the setting of cookies or delete existing cookies at any time in your web browser settings.</p>
         </section>
 
         <section class="section">
-          <h2 class="section-title">8. External Service Providers and Server Location</h2>
+          <h2 class="section-title">9. External Service Providers and Server Location</h2>
           <p>To provide our online services, we rely on the following service providers:</p>
 
           <ul>
@@ -474,13 +510,16 @@
             Provider: Hostinger International Ltd.<br>
             Server location: Germany (European Union).<br>
             Data is transferred to the server exclusively in accordance with GDPR data protection standards. A data processing agreement (DPA) is in place with the provider. More information: <a href="https://www.hostinger.com/privacy-policy" target="_blank" rel="noopener">Hostinger Privacy Policy</a></li>
+            <li><strong>AI service for the help assistant:</strong><br>
+            Provider: Anthropic, PBC, San Francisco, USA (service “Claude”).<br>
+            Only questions to the help assistant, the conversation history and the matching help texts are transmitted (see section 6), without IP address. The transfer to the USA is based on the EU Standard Contractual Clauses. More information: <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
             <li><strong>Google Search Console:</strong><br>
             We use Google Search Console for technical diagnostics and to ensure our website can be found in Google Search. Only aggregated, non-personal metrics are collected. More information: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
           </ul>
         </section>
 
         <section class="section">
-          <h2 class="section-title">9. Legal Basis for Processing</h2>
+          <h2 class="section-title">10. Legal Basis for Processing</h2>
           <p>Where the GDPR applies, data processing is based on the following legal grounds (Art. 6(1) GDPR):</p>
 
           <ul>
@@ -493,16 +532,17 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">10. Storage Period and Deletion</h2>
+          <h2 class="section-title">11. Storage Period and Deletion</h2>
           <ul>
             <li><strong>File contents (server tools):</strong> Held transiently in memory and automatically, completely and irrevocably deleted from the servers after no more than 12 hours.</li>
             <li><strong>Client-side tools:</strong> Data remains exclusively on your device and is never stored by us.</li>
+            <li><strong>Help assistant:</strong> Answers are not stored. Questions for which the assistant finds no answer are deleted automatically after 30 days. The conversation history in the browser is deleted when you close the tab.</li>
             <li><strong>Server connection data:</strong> Deleted on a rolling basis as soon as the technical purpose of security logging has been fulfilled.</li>
           </ul>
         </section>
 
         <section class="section">
-          <h2 class="section-title">11. Your Rights</h2>
+          <h2 class="section-title">12. Your Rights</h2>
           <p>Under the Swiss FADP and, where applicable, the GDPR, you have the following rights regarding your data:</p>
 
           <ul>
@@ -521,7 +561,7 @@
         </section>
 
         <section class="section">
-          <h2 class="section-title">12. Updates to This Policy</h2>
+          <h2 class="section-title">13. Updates to This Policy</h2>
           <p>We reserve the right to amend this Privacy Policy where this becomes necessary due to legal changes or technical developments. The current version is available at any time at <a href="https://kodinitools.com/datenschutz/">kodinitools.com</a>.</p>
         </section>
 
